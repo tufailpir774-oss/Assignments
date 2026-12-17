@@ -44,9 +44,9 @@ module dob_detector_tb();
 
         
         if (detected == 1'b1)
-            $display("SUCCESS: Birthday sequence detected!");
+            $display("SUCCESS: Birthday sequence detected");
         else
-            $display("ERROR: Birthday sequence not detected!");
+            $display("ERROR: Birthday sequence not detected");
 
      
         #10;
