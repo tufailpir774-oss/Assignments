@@ -1,5 +1,3 @@
-`timescale 1ns / 1ps
-
 module fifo_async(
     input  wire clkA, clkB, rst,
     output reg  full, empty,
