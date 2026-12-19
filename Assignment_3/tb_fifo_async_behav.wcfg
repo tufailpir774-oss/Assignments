@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_fifo_async_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_fifo_async" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,000.001 ns"></ZoomEndTime>
+      <Cursor1Time time="1,000.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="231"></NameColumnWidth>
+      <ValueColumnWidth column_width="232"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="48" />
+   <wvobject fp_name="/tb_fifo_async/clkA1" type="logic">
+      <obj_property name="ElementShortName">clkA1</obj_property>
+      <obj_property name="ObjectShortName">clkA1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/clkB1" type="logic">
+      <obj_property name="ElementShortName">clkB1</obj_property>
+      <obj_property name="ObjectShortName">clkB1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/rst1" type="logic">
+      <obj_property name="ElementShortName">rst1</obj_property>
+      <obj_property name="ObjectShortName">rst1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/full1" type="logic">
+      <obj_property name="ElementShortName">full1</obj_property>
+      <obj_property name="ObjectShortName">full1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/empty1" type="logic">
+      <obj_property name="ElementShortName">empty1</obj_property>
+      <obj_property name="ObjectShortName">empty1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/wr_en1" type="logic">
+      <obj_property name="ElementShortName">wr_en1</obj_property>
+      <obj_property name="ObjectShortName">wr_en1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/rd_en1" type="logic">
+      <obj_property name="ElementShortName">rd_en1</obj_property>
+      <obj_property name="ObjectShortName">rd_en1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/data_error1" type="logic">
+      <obj_property name="ElementShortName">data_error1</obj_property>
+      <obj_property name="ObjectShortName">data_error1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/wr_data1" type="array">
+      <obj_property name="ElementShortName">wr_data1[7:0]</obj_property>
+      <obj_property name="ObjectShortName">wr_data1[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/rd_data1" type="array">
+      <obj_property name="ElementShortName">rd_data1[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_data1[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/received_data1" type="array">
+      <obj_property name="ElementShortName">received_data1[7:0]</obj_property>
+      <obj_property name="ObjectShortName">received_data1[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/clkA2" type="logic">
+      <obj_property name="ElementShortName">clkA2</obj_property>
+      <obj_property name="ObjectShortName">clkA2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/clkB2" type="logic">
+      <obj_property name="ElementShortName">clkB2</obj_property>
+      <obj_property name="ObjectShortName">clkB2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/rst2" type="logic">
+      <obj_property name="ElementShortName">rst2</obj_property>
+      <obj_property name="ObjectShortName">rst2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/full2" type="logic">
+      <obj_property name="ElementShortName">full2</obj_property>
+      <obj_property name="ObjectShortName">full2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/empty2" type="logic">
+      <obj_property name="ElementShortName">empty2</obj_property>
+      <obj_property name="ObjectShortName">empty2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/wr_en2" type="logic">
+      <obj_property name="ElementShortName">wr_en2</obj_property>
+      <obj_property name="ObjectShortName">wr_en2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/rd_en2" type="logic">
+      <obj_property name="ElementShortName">rd_en2</obj_property>
+      <obj_property name="ObjectShortName">rd_en2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/data_error2" type="logic">
+      <obj_property name="ElementShortName">data_error2</obj_property>
+      <obj_property name="ObjectShortName">data_error2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/wr_data2" type="array">
+      <obj_property name="ElementShortName">wr_data2[7:0]</obj_property>
+      <obj_property name="ObjectShortName">wr_data2[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/rd_data2" type="array">
+      <obj_property name="ElementShortName">rd_data2[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_data2[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/received_data2" type="array">
+      <obj_property name="ElementShortName">received_data2[7:0]</obj_property>
+      <obj_property name="ObjectShortName">received_data2[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/clkA3" type="logic">
+      <obj_property name="ElementShortName">clkA3</obj_property>
+      <obj_property name="ObjectShortName">clkA3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/clkB3" type="logic">
+      <obj_property name="ElementShortName">clkB3</obj_property>
+      <obj_property name="ObjectShortName">clkB3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/rst3" type="logic">
+      <obj_property name="ElementShortName">rst3</obj_property>
+      <obj_property name="ObjectShortName">rst3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/full3" type="logic">
+      <obj_property name="ElementShortName">full3</obj_property>
+      <obj_property name="ObjectShortName">full3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/empty3" type="logic">
+      <obj_property name="ElementShortName">empty3</obj_property>
+      <obj_property name="ObjectShortName">empty3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/wr_en3" type="logic">
+      <obj_property name="ElementShortName">wr_en3</obj_property>
+      <obj_property name="ObjectShortName">wr_en3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/rd_en3" type="logic">
+      <obj_property name="ElementShortName">rd_en3</obj_property>
+      <obj_property name="ObjectShortName">rd_en3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/data_error3" type="logic">
+      <obj_property name="ElementShortName">data_error3</obj_property>
+      <obj_property name="ObjectShortName">data_error3</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/wr_data3" type="array">
+      <obj_property name="ElementShortName">wr_data3[7:0]</obj_property>
+      <obj_property name="ObjectShortName">wr_data3[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/rd_data3" type="array">
+      <obj_property name="ElementShortName">rd_data3[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_data3[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/received_data3" type="array">
+      <obj_property name="ElementShortName">received_data3[7:0]</obj_property>
+      <obj_property name="ObjectShortName">received_data3[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/wr1" type="array">
+      <obj_property name="ElementShortName">wr1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wr1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/rd1" type="array">
+      <obj_property name="ElementShortName">rd1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rd1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/f1" type="array">
+      <obj_property name="ElementShortName">f1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">f1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/e1" type="array">
+      <obj_property name="ElementShortName">e1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">e1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/v1" type="array">
+      <obj_property name="ElementShortName">v1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">v1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/wr2" type="array">
+      <obj_property name="ElementShortName">wr2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wr2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/rd2" type="array">
+      <obj_property name="ElementShortName">rd2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rd2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/f2" type="array">
+      <obj_property name="ElementShortName">f2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">f2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/e2" type="array">
+      <obj_property name="ElementShortName">e2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">e2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/v2" type="array">
+      <obj_property name="ElementShortName">v2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">v2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/wr3" type="array">
+      <obj_property name="ElementShortName">wr3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wr3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/rd3" type="array">
+      <obj_property name="ElementShortName">rd3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rd3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/f3" type="array">
+      <obj_property name="ElementShortName">f3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">f3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/e3" type="array">
+      <obj_property name="ElementShortName">e3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">e3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_fifo_async/v3" type="array">
+      <obj_property name="ElementShortName">v3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">v3[31:0]</obj_property>
+   </wvobject>
+</wave_config>
