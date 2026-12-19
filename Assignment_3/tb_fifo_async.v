@@ -1,5 +1,3 @@
-`timescale 1ns / 1ps
-
 module tb_fifo_async;
 
     reg clkA1 = 0, clkB1 = 0, rst1 = 1;
