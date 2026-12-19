@@ -1,0 +1,29 @@
+Objective: Design an asynchronous FIFO controller using Verilog with independent write and read Finite State Machines.
+
+Specifications:
+
+FIFO Depth: 64
+
+Data Width: 8 bits
+
+Active-high reset
+
+Independent write and read clocks
+
+Data pattern: 00, 01, 02, 03 (repeating)
+
+Verification: Simulate using three clock configurations:
+
+100 MHz / 100 MHz
+
+100 MHz / 75 MHz
+
+75 MHz / 100 MHz
+
+Files:
+
+fifo_async.v – RTL Design
+
+tb_fifo_async.v – Testbench
+
+tb_fifo_async_behav.wcfg
