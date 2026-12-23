@@ -1,5 +1,3 @@
-`timescale 1ns / 1ps
-
 module dob_detector(
     input wire clk,
     input wire reset,
